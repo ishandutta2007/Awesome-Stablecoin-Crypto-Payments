@@ -45,9 +45,9 @@ The **global stablecoin market** surpassed **$200B in total supply** (2024), wit
 
 ## 🔧 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the project's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the project's stargazers page.*
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub Repo stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers) | ![Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=flat-square&color=gold) | Flagship self-hosted, open-source cryptocurrency payment processor with zero third-party fees, POS apps, invoicing, Lightning Network, and plugin extensibility. |
 | **[Safe (formerly Gnosis Safe)](https://github.com/safe-global/safe-smart-account)** [![GitHub Repo stars](https://img.shields.io/github/stars/safe-global/safe-smart-account?style=social&color=white)](https://github.com/safe-global/safe-smart-account/stargazers) | ![Stars](https://img.shields.io/github/stars/safe-global/safe-smart-account?style=flat-square&color=gold) | Industry-standard open-source programmable smart contract wallet securing multi-signature corporate stablecoin treasuries and automated payment batching. |
@@ -72,7 +72,7 @@ The **global stablecoin market** surpassed **$200B in total supply** (2024), wit
 
 ### Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[foundry](https://github.com/foundry-rs/foundry)** [![GitHub Repo stars](https://img.shields.io/github/stars/foundry-rs/foundry?style=social&color=white)](https://github.com/foundry-rs/foundry/stargazers) | ![Stars](https://img.shields.io/github/stars/foundry-rs/foundry?style=flat-square&color=gold) | Fast Rust-based Ethereum smart contract development, testing, and auditing framework for custom stablecoin payment routers. |
 | **[viem](https://github.com/wevm/viem)** [![GitHub Repo stars](https://img.shields.io/github/stars/wevm/viem?style=social&color=white)](https://github.com/wevm/viem/stargazers) | ![Stars](https://img.shields.io/github/stars/wevm/viem?style=flat-square&color=gold) | Lightweight, type-safe TypeScript interface for interacting with EVM chains, ERC-20 stablecoins, and ERC-4337 smart accounts. |
@@ -88,7 +88,7 @@ The **global stablecoin market** surpassed **$200B in total supply** (2024), wit
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing format).
-3. **Include**: name, link, 1–2 sentence description, category (SaaS/Open-Source), pricing/free-tier (for SaaS), star count (for OSS).
+3. **Include**: name, link, 1–2 sentence description, category (SaaS/Open-Source), pricing/free-tier (for SaaS), Stars_Count (for OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
