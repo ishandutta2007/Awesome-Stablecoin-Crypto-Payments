@@ -118,5 +118,4 @@ If this curated list saves you research time or helps you build better payment i
 
 ## 📈 Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Stablecoin-Crypto-Payments&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Stablecoin-Crypto-Payments&type=date&legend=top-left)
-[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Stablecoin-Crypto-Payments&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Stablecoin-Crypto-Payments&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Stablecoin-Crypto-Payments&type=Date)](https://www.star-history.com/#ishandutta2007/Awesome-Stablecoin-Crypto-Payments&type=date&legend=top-left)
